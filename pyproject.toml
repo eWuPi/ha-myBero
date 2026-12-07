@@ -1,0 +1,25 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "RET", "PIE", "RUF"]
+ignore = [
+    "E501",  # długie linie w opisach rejestrów
+    "RUF001", "RUF002", "RUF003",  # polskie znaki i myślniki w tekstach
+    "RET504",  # czytelność: wynik w zmiennej przed return
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["homeassistant", "custom_components"]
+
+[tool.ruff.lint.per-file-ignores]
+"custom_components/bero/config_flow.py" = ["B904"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# `-p no:homeassistant`: testy nie potrzebują HA, a globalnie zainstalowany
+# pytest-homeassistant-custom-component przejmuje event loop i psuje asyncio.run().
+addopts = "-q -p no:homeassistant"
+filterwarnings = ["error::DeprecationWarning"]

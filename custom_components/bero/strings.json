@@ -1,0 +1,89 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Centralka myBero",
+        "description": "Podaj adres centralki myBero. Wykryte w sieci centralki są na liście propozycji; wpisany ręcznie adres ma pierwszeństwo. Zaznacz „Przeszukaj sieć ponownie”, aby skan powtórzyć (z podanym użytkownikiem i hasłem odczyta też nazwę centralki).",
+        "data": {
+          "propozycja": "Wykryte centralki (propozycja)",
+          "host": "Adres IP centralki (wpisanie nadpisuje propozycję)",
+          "port": "Port",
+          "username": "Użytkownik",
+          "password": "Hasło",
+          "name": "Nazwa instalacji (puste = nazwa z centralki)",
+          "prefix": "Przedrostek encji",
+          "skanuj": "Przeszukaj sieć ponownie"
+        }
+      },
+      "sensors": {
+        "title": "Przypisanie czujników",
+        "description": "Pokoje: {pokoje}, czujniki: {czujniki}. Przypisz każdy czujnik do pokoju albo wybierz „— pomiń —”. Propozycja pochodzi z numeracji urządzeń w centralce (pokój 100+i → czujnik i+1), więc popraw tylko wyjątki.",
+        "data": {
+          "sensor_1": "Czujnik 1",
+          "sensor_2": "Czujnik 2",
+          "sensor_3": "Czujnik 3",
+          "sensor_4": "Czujnik 4",
+          "sensor_5": "Czujnik 5",
+          "sensor_6": "Czujnik 6",
+          "sensor_7": "Czujnik 7",
+          "sensor_8": "Czujnik 8",
+          "sensor_9": "Czujnik 9",
+          "sensor_10": "Czujnik 10",
+          "sensor_11": "Czujnik 11",
+          "sensor_12": "Czujnik 12",
+          "sensor_13": "Czujnik 13",
+          "sensor_14": "Czujnik 14",
+          "sensor_15": "Czujnik 15",
+          "sensor_16": "Czujnik 16",
+          "sensor_17": "Czujnik 17",
+          "sensor_18": "Czujnik 18",
+          "sensor_19": "Czujnik 19",
+          "sensor_20": "Czujnik 20"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Dane logowania myBero",
+        "description": "Centralka odrzuciła dane logowania. Podaj nowe hasło.",
+        "data": {
+          "username": "Użytkownik",
+          "password": "Hasło"
+        }
+      },
+      "reconfigure": {
+        "title": "Zmiana ustawień centralki",
+        "data": {
+          "host": "Adres IP centralki",
+          "port": "Port",
+          "username": "Użytkownik",
+          "password": "Hasło",
+          "name": "Nazwa instalacji"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Brak połączenia z centralką — sprawdź adres i port.",
+      "invalid_auth": "Błędne dane logowania do centralki.",
+      "unknown": "Nieoczekiwany błąd centralki.",
+      "nie_znaleziono": "Nie znaleziono centralki myBero w sieci — wpisz adres ręcznie.",
+      "required": "Podaj adres IP centralki."
+    },
+    "abort": {
+      "already_configured": "Ta centralka jest już dodana.",
+      "reauth_successful": "Dane logowania zaktualizowane.",
+      "reconfigure_successful": "Konfiguracja zaktualizowana."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje myBero",
+        "description": "Interwał odpytywania, przedrostek encji i przypisanie czujników.",
+        "data": {
+          "scan_interval": "Interwał odpytywania (s)",
+          "prefix": "Przedrostek encji",
+          "sensor_1": "Czujnik"
+        }
+      }
+    }
+  }
+}

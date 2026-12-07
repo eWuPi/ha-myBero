@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="960" height="330" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2937">Jak integracja łączy się z centralą myBero</text>
+
+  <!-- Home Assistant -->
+  <rect x="30" y="70" width="270" height="200" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="165" y="96" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Home Assistant</text>
+  <rect x="48" y="110" width="234" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="165" y="132" text-anchor="middle" font-size="12" fill="#334155">DataUpdateCoordinator</text>
+  <g font-size="11.5" fill="#334155">
+    <rect x="48" y="152" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="103" y="169" text-anchor="middle">climate</text>
+    <rect x="172" y="152" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="227" y="169" text-anchor="middle">sensor</text>
+    <rect x="48" y="186" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="103" y="203" text-anchor="middle">number</text>
+    <rect x="172" y="186" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="227" y="203" text-anchor="middle">select</text>
+    <rect x="48" y="220" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="103" y="237" text-anchor="middle">switch</text>
+    <rect x="172" y="220" width="110" height="26" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="227" y="237" text-anchor="middle">binary_sensor</text>
+  </g>
+
+  <!-- połączenie -->
+  <line x1="300" y1="170" x2="380" y2="170" stroke="#475569" stroke-width="2"/>
+  <polygon points="380,164 394,170 380,176" fill="#475569"/>
+  <text x="347" y="158" text-anchor="middle" font-size="10.5" fill="#475569">HTTP Basic</text>
+  <text x="347" y="188" text-anchor="middle" font-size="10.5" fill="#475569">LAN</text>
+
+  <!-- Centrala -->
+  <rect x="394" y="70" width="240" height="200" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="514" y="96" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Centrala myBero</text>
+  <g font-size="11.5" fill="#334155">
+    <rect x="412" y="110" width="204" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="514" y="130" text-anchor="middle">GET /syncvalues.cgi</text>
+    <rect x="412" y="146" width="204" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="514" y="166" text-anchor="middle">GET /getregister.cgi</text>
+    <rect x="412" y="182" width="204" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="514" y="202" text-anchor="middle">GET /setregister.cgi</text>
+    <rect x="412" y="218" width="204" height="30" rx="5" fill="#fee2e2" stroke="#fca5a5"/>
+    <text x="514" y="238" text-anchor="middle" font-size="10.5">rfbonding / radiocmd — nieużywane</text>
+  </g>
+
+  <!-- RF -->
+  <line x1="634" y1="170" x2="716" y2="170" stroke="#475569" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="716,164 730,170 716,176" fill="#475569"/>
+  <text x="677" y="158" text-anchor="middle" font-size="10.5" fill="#475569">RF 868 MHz</text>
+
+  <!-- urządzenia -->
+  <rect x="730" y="70" width="200" height="200" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="830" y="96" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Pokoje</text>
+  <g font-size="11.5" fill="#334155">
+    <rect x="748" y="110" width="164" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="830" y="130" text-anchor="middle">głowica TH2 (vid 21–70)</text>
+    <rect x="748" y="146" width="164" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="830" y="166" text-anchor="middle">czujnik BT5B / BT2</text>
+    <rect x="748" y="182" width="164" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="830" y="202" text-anchor="middle">czujnik pokoju (vid 1–20)</text>
+    <rect x="748" y="218" width="164" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="830" y="238" text-anchor="middle">przekaźniki pokoju</text>
+  </g>
+
+  <text x="480" y="304" text-anchor="middle" font-size="11" fill="#64748b">Jedno odpytanie syncvalues.cgi na cykl (domyślnie 30 s); zapis tylko na żądanie encji, partiami po 20 rejestrów.</text>
+</svg>

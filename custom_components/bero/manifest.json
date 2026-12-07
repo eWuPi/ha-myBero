@@ -1,0 +1,15 @@
+{
+  "domain": "bero",
+  "name": "myBero",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "network"
+  ],
+  "documentation": "https://github.com/eWuPi/ha-myBero",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.3"
+}

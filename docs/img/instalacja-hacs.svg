@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="960" height="250" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2937">Instalacja przez HACS — pięć kroków</text>
+  <g font-size="11.5">
+    <!-- krok 1 -->
+    <rect x="24" y="60" width="168" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <circle cx="52" cy="86" r="14" fill="#0ea5e9"/>
+    <text x="52" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+    <text x="120" y="91" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">HACS</text>
+    <text x="108" y="118" text-anchor="middle" fill="#334155">menu ⋮</text>
+    <text x="108" y="138" text-anchor="middle" font-weight="600" fill="#0f172a">Repozytoria własne</text>
+    <text x="108" y="160" text-anchor="middle" fill="#64748b">+ Dodaj</text>
+
+    <!-- krok 2 -->
+    <rect x="216" y="60" width="168" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <circle cx="244" cy="86" r="14" fill="#0ea5e9"/>
+    <text x="244" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+    <text x="312" y="91" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Adres repo</text>
+    <text x="300" y="118" text-anchor="middle" fill="#334155">github.com/eWuPi</text>
+    <text x="300" y="138" text-anchor="middle" font-weight="600" fill="#0f172a">/ha-myBero</text>
+    <text x="300" y="160" text-anchor="middle" fill="#64748b">kategoria: Integration</text>
+
+    <!-- krok 3 -->
+    <rect x="408" y="60" width="168" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <circle cx="436" cy="86" r="14" fill="#0ea5e9"/>
+    <text x="436" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+    <text x="504" y="91" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Pobierz</text>
+    <text x="492" y="118" text-anchor="middle" fill="#334155">na liście integracji</text>
+    <text x="492" y="138" text-anchor="middle" font-weight="600" fill="#0f172a">myBero</text>
+    <text x="492" y="160" text-anchor="middle" fill="#64748b">przycisk „Pobierz”</text>
+
+    <!-- krok 4 -->
+    <rect x="600" y="60" width="168" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <circle cx="628" cy="86" r="14" fill="#0ea5e9"/>
+    <text x="628" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4</text>
+    <text x="696" y="91" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Restart HA</text>
+    <text x="684" y="118" text-anchor="middle" fill="#334155">Ustawienia → System</text>
+    <text x="684" y="138" text-anchor="middle" font-weight="600" fill="#0f172a">Uruchom ponownie</text>
+    <text x="684" y="160" text-anchor="middle" fill="#64748b">wymagane</text>
+
+    <!-- krok 5 -->
+    <rect x="792" y="60" width="144" height="120" rx="10" fill="#ecfdf5" stroke="#86efac"/>
+    <circle cx="820" cy="86" r="14" fill="#22c55e"/>
+    <text x="820" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5</text>
+    <text x="876" y="91" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Dodaj</text>
+    <text x="864" y="118" text-anchor="middle" fill="#334155">Urządzenia i usługi</text>
+    <text x="864" y="138" text-anchor="middle" font-weight="600" fill="#0f172a">+ myBero</text>
+    <text x="864" y="160" text-anchor="middle" fill="#64748b">adres + konto</text>
+
+    <g stroke="#94a3b8" stroke-width="1.6" fill="none">
+      <path d="M194 120 h18"/><path d="M386 120 h18"/><path d="M578 120 h18"/><path d="M770 120 h18"/>
+    </g>
+    <g fill="#94a3b8">
+      <polygon points="212,114 224,120 212,126"/><polygon points="404,114 416,120 404,126"/>
+      <polygon points="596,114 608,120 596,126"/><polygon points="788,114 800,120 788,126"/>
+    </g>
+  </g>
+  <text x="480" y="216" text-anchor="middle" font-size="11" fill="#64748b">Po restarcie encje pojawiają się jako urządzenia „myBero”: centralka oraz osobne urządzenie na każdy pokój.</text>
+</svg>

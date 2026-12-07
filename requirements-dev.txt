@@ -1,0 +1,4 @@
+# Narzędzia deweloperskie (nie są wymagane w Home Assistant)
+pytest>=8.0
+aiohttp>=3.9
+ruff>=0.5

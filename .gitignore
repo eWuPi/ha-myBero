@@ -1,0 +1,41 @@
+# Pliki tymczasowe i lokalne
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Katalogi robocze
+cache/
+scratch/
+tmp/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Sekrety i dane lokalne — nigdy do repozytorium
+secrets/
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+sync.txt
+sync_now*.txt
+*credentials*
+*secret*
+
+# Zrzuty z centralki (mogą zawierać dane instalacji)
+syncvalues*.json
+state*.json
+registry*.json
+devices*.json
+
+# Logi i edytory
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
