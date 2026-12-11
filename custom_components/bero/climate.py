@@ -45,7 +45,10 @@ class BeroRoomThermostat(BeroRoomEntity, ClimateEntity):
     _attr_native_temperature_unit = UnitOfTemperature.CELSIUS
     _attr_hvac_modes: ClassVar[list[HVACMode]] = [HVACMode.OFF, HVACMode.HEAT]
     _attr_preset_modes: ClassVar[list[str]] = list(PRESETS)
-    _attr_native_target_temperature_step = 0.25
+    # Krok nastawy w stopniach. W HA to `_attr_target_temperature_step` — nie ma
+    # wariantu „native_*" (ten atrybut po prostu nie istnieje i jest ignorowany,
+    # przez co karta termostatu schodziła do domyślnych 0,5 °C).
+    _attr_target_temperature_step = 0.1
     _attr_supported_features = (
         ClimateEntityFeature.TARGET_TEMPERATURE | ClimateEntityFeature.PRESET_MODE
     )
@@ -151,7 +154,7 @@ class BeroRoomThermostat(BeroRoomEntity, ClimateEntity):
         base = self._base
         register = THRESHOLD_REGS[max(base - 1, 0)]
         values: list[tuple[int, str, Any]] = [
-            (self.vid, register, f"{float(temperature):.2f}")
+            (self.vid, register, f"{float(temperature):.1f}")
         ]
         if base == 0:
             values.append((self.vid, "temp_pre", 1 + self._offset))

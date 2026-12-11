@@ -147,7 +147,7 @@ zachowuje pierwsze `entity_id`; wymaga usunięcia encji, by powstały od nowa.
 | Encja | Typ | Nazwa | Rejestr | Zakres |
 |---|---|---|---|---|
 | `switch.bero_centrala_tryb_urlopowy` | switch | Tryb urlopowy | `holiday_en` | 0/1 |
-| `number.bero_centrala_temperatura_urlopowa` | number | Temperatura urlopowa | `holiday_temp` | 2–40 °C, 0.25 |
+| `number.bero_centrala_temperatura_urlopowa` | number | Temperatura urlopowa | `holiday_temp` | 2–40 °C, 0.1 |
 | `sensor.bero_centrala_urlop_od` / `_do` | sensor | Urlop od / do | `holiday_start` / `_stop` | ISO 8601, np. `2026-12-01T22:00:00+01:00` |
 | `binary_sensor.bero_centrala_urlop_aktywny` | binary | Urlop aktywny | `holiday_state` | — |
 | `number.bero_centrala_temperatura_antyzamrozeniowa` | number | Antyzamrożenie | `temp_no_frost` | 2–15 °C |
@@ -247,7 +247,7 @@ widocznych jest **161** — 3 encje ID pustych pokoi są wyłączone.
 | `preset_mode` | `temp_pre % 4` |
 | `current_temperature` | głowica `vtemp` (fallback: czujnik pokoju) |
 | `target_temperature` | pokój `temp` (odczyt), zapis → **próg aktywnego presetu** |
-| `target_temp_step` | 0.25 (zgodnie z tym, co przyjmuje centralka) |
+| `target_temp_step` | 0.1 (centralka przyjmuje dziesiąte części stopnia) |
 | `min_temp` / `max_temp` | z `min`/`max` rejestru aktywnego progu, fallback 10–40 |
 | `hvac_action` | `heating` gdy `heat=1`, inaczej `idle` |
 | `preset_mode = obnizona` + blokada | osobny `select.*_blokada` (Brak / Stała / 1 h / 2 h) |

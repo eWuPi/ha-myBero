@@ -63,9 +63,9 @@ Zapis wymaga `admin` lub `root` — `user` czyta, ale nie pisze; integracja spra
 
 | Rejestr | Zakres / wartości | Encja w HA |
 |---|---|---|
-| `t_lo` | **10–40 °C, krok 0,5** (min/max z centralki) | `number.bero_<pokój>_obnizona` |
-| `t_norm` | **10–40 °C, krok 0,5** | `number.bero_<pokój>_komfortowa` |
-| `t_hi` | **10–40 °C, krok 0,5** | `number.bero_<pokój>_komfort_plus` |
+| `t_lo` | **10–40 °C, krok 0,1** (min/max z centralki) | `number.bero_<pokój>_obnizona` |
+| `t_norm` | **10–40 °C, krok 0,1** | `number.bero_<pokój>_komfortowa` |
+| `t_hi` | **10–40 °C, krok 0,1** | `number.bero_<pokój>_komfort_plus` |
 | `temp_pre` | `0` ochrona, `1` obniżona, `2` komfortowa, `3` komfort plus; `+4` blokada stała, `+16` 1 h, `+32` 2 h | `climate.preset_mode` + `select.bero_<pokój>_blokada` |
 | `tbl` | harmonogram tygodniowy w hex (7 × 48 półgodzin × 2 bity) | `sensor` z atrybutem + usługa `bero.set_harmonogram` |
 | `relays` | maska bitowa przekaźników grzejących pokój | diagnostyka / „konfiguracja” |
@@ -133,8 +133,8 @@ W integracji:
 
 Presety (`climate.preset_mode`): `ochrona` (0), `obnizona` (1), `komfortowa` (2),
 `komfort_plus` (3). Wartości progów to trzy osobne, w pełni edytowalne encje `number`
-z zakresem **10–40 °C** i krokiem 0,5 — dokładnie jak w aplikacji, gdzie każdemu
-z trzech poziomów nadaje się własną temperaturę.
+z zakresem **10–40 °C** i krokiem 0,1 (centralka przyjmuje dziesiąte części stopnia;
+aplikacja myBERO sama skacze co 0,5, ale to ograniczenie UI, nie sprzętu).
 
 `climate.set_temperature` zapisuje wartość do progu **aktywnego** presetu
 (`obnizona` → `t_lo`, `komfortowa` → `t_norm`, `komfort_plus` → `t_hi`), z walidacją

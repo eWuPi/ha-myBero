@@ -28,6 +28,14 @@ ROOM_THRESHOLDS = (
 )
 
 
+def _render(value: float, step: float) -> str:
+    """Formatuje wartość do zapisu w centralce z dokładnością wynikającą z kroku."""
+    if step >= 1:
+        return str(round(value))
+    decimals = 1 if step >= 0.1 else 2
+    return f"{round(value, decimals):.{decimals}f}"
+
+
 @dataclass(frozen=True, kw_only=True)
 class CentralNumber:
     register: str
@@ -47,7 +55,7 @@ CENTRAL_NUMBERS: tuple[CentralNumber, ...] = (
         name="Temperatura urlopowa",
         minimum=2,
         maximum=40,
-        step=0.25,
+        step=0.1,
         unit=UnitOfTemperature.CELSIUS,
         device_class=NumberDeviceClass.TEMPERATURE,
     ),
@@ -57,7 +65,7 @@ CENTRAL_NUMBERS: tuple[CentralNumber, ...] = (
         name="Antyzamrożenie",
         minimum=2,
         maximum=15,
-        step=0.25,
+        step=0.1,
         unit=UnitOfTemperature.CELSIUS,
         device_class=NumberDeviceClass.TEMPERATURE,
     ),
@@ -161,7 +169,7 @@ class BeroRoomThreshold(BeroRoomEntity, NumberEntity):
     """Próg temperatury presetu (10–40 °C z centralki)."""
 
     _attr_mode = NumberMode.BOX
-    _attr_native_step = 0.25
+    _attr_native_step = 0.1
     _attr_native_unit_of_measurement = UnitOfTemperature.CELSIUS
     _attr_device_class = NumberDeviceClass.TEMPERATURE
 
@@ -218,7 +226,7 @@ class BeroCentralNumber(BeroCentralEntity, NumberEntity):
         return to_float(self.central_value(self._description.register))
 
     async def async_set_native_value(self, value: float) -> None:
-        rendered = f"{value:.2f}" if self._description.step < 1 else str(int(value))
+        rendered = _render(value, self._description.step)
         await self.coordinator.async_write(
             [(0, self._description.register, rendered)]
         )

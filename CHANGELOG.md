@@ -1,5 +1,17 @@
 # Zmiany
 
+## 1.0.4 — 2026-12-11
+
+- **Nastawy temperatur co 0,1 °C** zamiast co 0,5 °C. Karta termostatu schodziła do
+  domyślnego kroku 0,5, bo integracja ustawiała `_attr_native_target_temperature_step` —
+  taki atrybut w HA nie istnieje (poprawny to `_attr_target_temperature_step`) i był
+  po cichu ignorowany.
+- Progi presetów (`t_lo`/`t_norm`/`t_hi`) oraz temperatury centralki (urlopowa,
+  antyzamrożeniowa) mają krok 0,1. Centralka przyjmuje dziesiąte części stopnia —
+  sprawdzone zapisem i odczytem (16,1 / 21,3 °C wracają bez zaokrąglania).
+- Zapis formatuje wartość z dokładnością wynikającą z kroku encji (0,1 °C, 0,05 °C, 1 %),
+  więc do centralki nie lecą zbędne zera.
+
 ## 1.0.3 — 2026-12-07
 
 - Wydanie porządkowe: repozytorium bez konfiguracji CI, testy i lint uruchamiane lokalnie.

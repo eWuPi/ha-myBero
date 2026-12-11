@@ -38,7 +38,7 @@ i pusta nazwa (encje nie powstają, urządzenie pokoju zostaje puste).
 
 | Rejestr | Przykład `v` | `min` | `max` | Znaczenie |
 | --- | --- | --- | --- | --- |
-| `t_lo` / `t_norm` / `t_hi` | 19.70 / 21.60 / 23.00 | **10.00** | **40.00** | progi: obniżona / komfortowa / komfort plus (krok 0.25) |
+| `t_lo` / `t_norm` / `t_hi` | 19.70 / 21.60 / 23.00 | **10.00** | **40.00** | progi: obniżona / komfortowa / komfort plus (krok 0.1 — centralka przyjmuje dziesiąte) |
 | `temp_pre` | 2 | 0 | 65535 | aktywny poziom + flagi blokady (niżej) |
 | `temp` | 21.60 | — | — | temperatura **zadana**, wyliczana przez centralkę (tylko odczyt) |
 | `heat` | 1 | 0 | 1 | czy pokój grzeje |
