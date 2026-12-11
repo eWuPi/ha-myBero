@@ -1,5 +1,14 @@
 # Zmiany
 
+## 1.0.5 — 2026-12-11
+
+- **Ikona integracji.** Dodane pliki brand: `custom_components/bero/brand/icon.png`
+  i `icon@2x.png`. Bez nich HACS pokazywał przy „myBero" ogólny placeholder z żółtym
+  ostrzeżeniem — od Home Assistant 2026.3 integracja custom dostarcza obrazki sama,
+  właśnie w folderze `brand/` wewnątrz katalogu integracji.
+- `manifest.json`: dodane `issue_tracker` i `codeowners` — HACS wymaga obu kluczy
+  do poprawnej walidacji repozytorium.
+
 ## 1.0.4 — 2026-12-11
 
 - **Nastawy temperatur co 0,1 °C** zamiast co 0,5 °C. Karta termostatu schodziła do
